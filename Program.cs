@@ -4,6 +4,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+// This comment was added on the feature-branch
+
 namespace Activity2SimpleConsoleApp
 {
     internal class Program
