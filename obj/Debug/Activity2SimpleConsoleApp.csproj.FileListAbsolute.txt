@@ -1,0 +1,7 @@
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\bin\Debug\Activity2SimpleConsoleApp.exe.config
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\bin\Debug\Activity2SimpleConsoleApp.exe
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\bin\Debug\Activity2SimpleConsoleApp.pdb
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\obj\Debug\Activity2SimpleConsoleApp.csproj.AssemblyReference.cache
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\obj\Debug\Activity2SimpleConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\obj\Debug\Activity2SimpleConsoleApp.exe
+C:\Users\63910\source\repos\Activity2SimpleConsoleApp\obj\Debug\Activity2SimpleConsoleApp.pdb
